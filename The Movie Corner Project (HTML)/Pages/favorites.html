@@ -4,12 +4,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="../images/the-movie-corner-logo.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand+SC&family=Ribeye&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/favorites.css">
     <title>Favorites</title>
 </head>
 <body>
-    <nav>
-        <img src="../images/the-movie-corner-logo.jpg" width="50" alt="the-movie-corner-logo">
-        <a href="../index.html">Home</a> | <a href="./reviews.html">Reviews</a> | <a href="#home">Favorites</a> | <a href="./suggest.html">Suggest</a> | <a href="./about.html">About</a>
+    <nav class="nav-bar">
+        <div class="img-n-title">
+            <a class="logo" href="../index.html">
+                <img src="../images/the-movie-corner-logo.jpg" width="50" alt="the-movie-corner-logo">
+                <span>The Movie Corner🎞️✨</span>
+            </a>
+        </div>
+
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="favorites.html">Favorites</a></li>
+            <li><a href="suggest.html">Suggest</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
     </nav>
     <h1>My All time Top 5</h1>
 
@@ -43,8 +60,11 @@
             <tr><td colspan="3">What should I watch next? <a href="suggest.html">Suggest a movie here</a>.</td></tr>
         </tfoot>
     </table>
-    <footer>
-        <p>&copy;2026 The Movie Corner🎞️✨</p>
+    <footer class="footer-wrapper">
+        <div class="footer-contents">
+            <p>&copy;2026 The Movie Corner🎞️✨</p>
+            <p>Watch. Reflect. Repeat.</p>
+        </div>
     </footer>
 </body>
 

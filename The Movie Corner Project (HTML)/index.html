@@ -3,23 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand+SC&family=Ribeye&display=swap" rel="stylesheet">
     <link rel="icon" href="images/the-movie-corner-logo.jpg">
+    <link rel="stylesheet" href="./css/base.css">
+    <link rel="stylesheet" href="./css/index.css">
     <title>Welcome to The Movie Corner</title>
 </head>
 <body>
-    <nav>
-        <img src="./images/the-movie-corner-logo.jpg" width="50" alt="the-movie-corner-logo">
-        <a href="#home">Home</a> | <a href="./Pages/reviews.html">Reviews</a> | <a href="./Pages/favorites.html">Favorites</a> | <a href="./Pages/suggest.html">Suggest</a> | <a href="./Pages/about.html">About</a>
+    <nav class="nav-bar">
+        <div class="img-n-title">
+            <a class="logo" href="index.html">
+                <img src="./images/the-movie-corner-logo.jpg" width="50" alt="the-movie-corner-logo">
+                <span>The Movie Corner🎞️✨</span>
+            </a>
+        </div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="./Pages/reviews.html">Reviews</a></li>
+            <li><a href="./Pages/favorites.html">Favorites</a></li>
+            <li><a href="./Pages/suggest.html">Suggest</a></li>
+            <li><a href="./Pages/about.html">About</a></li>
+        </ul>
     </nav>
 
-    <h1>The Movie Corner🎞️✨</h1>
+    <h1 class="page-title">The Movie Corner🎞️✨</h1>
 
-    <p>Hii, Welcome to The Movie Corner!! <br> This is just my personal little corner where I share honest reviews, my top favorite films and fun movie picks. I needed to build it because I am a film lover and my friends ask me to suggest them or to tell them the one they choose is good or not. I hope you will enjoy it too.</p>
+    <p>Hii, Welcome to The Movie Corner!! This is just my personal little corner where I share honest reviews, my top favorite films and fun movie picks. I needed to build it because I am a film lover and my friends ask me to suggest them or to tell them the one they choose is good or not. I hope you will enjoy it too.</p>
 
     <p>You can exploring from the <a href="./Pages/reviews.html">latest movie</a> or check the <a href="./Pages/favorites.html"> top 5 favourites list.</a></p>
     
-    <footer>
-        <p>&copy;2026 The Movie Corner🎞️✨</p>
+    <footer class="footer-wrapper">
+        <div class="footer-contents">
+            <p>&copy;2026 The Movie Corner🎞️✨</p>
+            <p>Watch. Reflect. Repeat.</p>
+        </div>
     </footer>
 </body>
 

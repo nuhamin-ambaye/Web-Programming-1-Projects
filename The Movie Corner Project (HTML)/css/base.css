@@ -1,0 +1,84 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #2B4C65;
+    --accent: #E5A93B;
+    --dark: #1E2429;
+    --bg: #F8F7F4;
+    --white: #FFFFFF;
+}
+
+body {
+    margin: 0;
+    font-family: "Patrick Hand SC", cursive;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--dark);
+    background-color: var(--bg);
+}
+
+.nav-bar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 5px 35px;
+    background-color: var(--primary);
+}
+
+.img-n-title .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: "Ribeye", serif;
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 50%;
+}
+
+.img-n-title .logo img {
+    width: 50px;
+    height: 50px;
+    border-radius: 60%;
+    object-fit: cover;
+}
+
+.nav-bar ul {
+    list-style-type: none;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    padding-top: 10px;
+    justify-content: center;
+    gap: 24px;
+}
+
+.nav-bar ul li a {
+    display: inline-block;
+    color: var(--white);
+    text-decoration: none;
+}
+
+.nav-bar ul a:hover{
+    color: var(--accent);
+}
+
+
+.footer-wrapper {
+    background-color: var(--primary);
+    color: var(--white);
+    padding: 0 35px;
+}
+
+.footer-contents {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 8px;
+}
+
