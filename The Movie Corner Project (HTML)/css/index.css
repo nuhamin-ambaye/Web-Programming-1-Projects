@@ -1,0 +1,37 @@
+.intro-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px;
+  text-align: center;
+}
+
+.intro-main {
+  background-color: var(--primary);
+  color: var(--white);
+  padding: 24px;
+  border-radius: var(--radius);
+}
+
+.intro-main .page-title {
+  margin-top: 0;
+  color: var(--white);
+}
+
+.intro-text {
+  margin: 0;
+}
+
+.intro-links {
+  background-color: var(--white);
+  color: var(--dark);
+  padding: 24px;
+  border-radius: var(--radius);
+  margin: 0;
+}
+
+.intro-links a {
+  color: var(--primary);
+}
